@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sagara Isles — Open World Courier</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="vignette"></div>
+
+<div id="spec-banner" class="hidden">14 landmarks · 48 courier missions · 8 vehicle types · 6 districts · 1 island to cross on foot, wheels and wings</div>
+
+<div id="hud-top-left" class="panel">
+  <div id="game-title">SAGARA ISLES</div>
+  <div id="clock-line"><span id="clock">09:00</span> · <span id="weather">Clear</span> · <span id="district">Harbor Quarter</span></div>
+  <div id="bars">
+    <div class="bar-row"><span>HP</span><div class="bar"><div id="hp-fill"></div></div></div>
+    <div class="bar-row"><span>ST</span><div class="bar"><div id="st-fill"></div></div></div>
+    <div class="bar-row"><span>XP</span><div class="bar"><div id="xp-fill"></div></div></div>
+  </div>
+  <div id="wallet">◉ <span id="coins">120</span> coins · Level <span id="level">1</span> · <span id="done">0</span>/48 missions</div>
+</div>
+
+<div id="hud-top-right" class="panel">
+  <canvas id="minimap" width="220" height="220"></canvas>
+  <div id="compass">N</div>
+</div>
+
+<div id="mission-card" class="panel">
+  <div id="mission-kicker">ACTIVE MISSION</div>
+  <div id="mission-name">—</div>
+  <div id="mission-desc">—</div>
+  <div id="mission-meta"><span id="mission-dist">—</span> · <span id="mission-time">—</span> · <span id="mission-pay">—</span></div>
+  <div id="mission-bar"><div id="mission-fill"></div></div>
+</div>
+
+<div id="toast" class="hidden"></div>
+<div id="prompt" class="hidden"></div>
+<div id="speedo" class="hidden"><span id="speed">0</span><small>km/h</small><div id="vehicle-name">—</div></div>
+
+<div id="bigmap" class="hidden">
+  <div id="bigmap-title">SAGARA ISLES — WORLD MAP · 14 landmarks · 6 districts</div>
+  <canvas id="bigmap-canvas" width="860" height="620"></canvas>
+  <div id="bigmap-legend">◆ landmark &nbsp; ● you &nbsp; ✦ mission target &nbsp; — route &nbsp; Press M to close</div>
+</div>
+
+<div id="title-screen">
+  <h1>SAGARA ISLES</h1>
+  <p class="tagline">14 landmarks · 48 courier missions · 8 vehicle types · 6 districts · day–night &amp; weather</p>
+  <p class="story">You are Nara, the island's fastest courier. Cross the bay city on foot, by scooter, truck, boat or glider — deliver to every landmark before the clock runs out.</p>
+  <button id="start-btn">▶ Start exploring</button>
+  <div class="controls">
+    <span><b>WASD</b> move / drive</span><span><b>Mouse drag</b> camera</span><span><b>E</b> enter vehicle</span>
+    <span><b>F</b> accept / deliver</span><span><b>Shift</b> sprint / boost</span><span><b>M</b> world map</span><span><b>T</b> time</span>
+  </div>
+</div>
+
+<script src="src/data.js"></script>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/game.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
